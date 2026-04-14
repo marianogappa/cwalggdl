@@ -43,3 +43,16 @@ python3 cwal_replay_dl.py \
 
 - Replays are stored under `replays/<gateway>-<alias>` by default.
 - Resume state is stored in `.downloaded_ids.json` in the output directory.
+
+## Flags
+
+- `--player-url` (required): cwal player URL.
+- `--out-dir`: output directory (default: `replays/<gateway>-<alias>`).
+- `--max-replays`: max replays per URL (default: `100`).
+- `--page-size`: metadata page size (default: `50`).
+- `--max-pages`: optional safety cap on fetched pages.
+- `--request-delay-ms`: delay between metadata requests (default: `700`).
+- `--download-delay-ms`: delay between replay downloads (default: `300`).
+- `--timeout-sec`: HTTP timeout in seconds (default: `30`).
+- `--dry-run`: list discovered replay URLs without downloading.
+- `--verbose`: print progress and retry logs.
